@@ -143,8 +143,9 @@ export async function updateTask(id: string, input: Partial<TaskInput>): Promise
   await delay(250);
   const tasks = read();
   const idx = tasks.findIndex((t) => t.id === id);
-  if (idx === -1) throw new Error("Task not found");
-  const updated: Task = { ...tasks[idx], ...input, updatedAt: now() };
+  const existing = tasks[idx];
+  if (!existing) throw new Error("Task not found");
+  const updated: Task = { ...existing, ...input, updatedAt: now() };
   const next = [...tasks];
   next[idx] = updated;
   write(next);
