@@ -11,6 +11,10 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { TaskProvider } from "@/lib/task-store";
+import { AppShell } from "@/components/app-shell";
+import { TaskDrawer } from "@/components/task-drawer";
+import { Toaster } from "@/components/ui/sonner";
 
 function NotFoundComponent() {
   return (
