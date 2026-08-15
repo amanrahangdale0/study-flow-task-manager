@@ -158,7 +158,7 @@ export function TaskDrawer() {
               />
             ) : (
               <Select
-                value={form.category || undefined}
+                value={form.category}
                 onValueChange={(v) => {
                   if (v === "__new") {
                     setNewCategory(true);
