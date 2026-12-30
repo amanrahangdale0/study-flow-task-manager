@@ -81,7 +81,7 @@ function Brand() {
       <span className="flex size-9 items-center justify-center rounded-xl bg-primary text-primary-foreground">
         <GraduationCap className="size-5" />
       </span>
-      <span className="text-[0.95rem] font-semibold tracking-tight">Scholar Tasks</span>
+      <span className="text-[0.95rem] font-semibold tracking-tight">Study Flow</span>
     </div>
   );
 }
@@ -140,7 +140,7 @@ export function AppShell({ children }: { children: ReactNode }) {
               <Menu className="size-5" />
             </Button>
             <div className="lg:hidden">
-              <span className="text-sm font-semibold tracking-tight">Scholar Tasks</span>
+              <span className="text-sm font-semibold tracking-tight">Study Flow</span>
             </div>
 
             <div className="relative ml-auto w-full max-w-md lg:ml-0">

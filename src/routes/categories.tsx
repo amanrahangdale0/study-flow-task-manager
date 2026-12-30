@@ -10,12 +10,12 @@ import { isOverdue } from "@/lib/api";
 export const Route = createFileRoute("/categories")({
   head: () => ({
     meta: [
-      { title: "Categories — Scholar Tasks" },
+      { title: "Categories — Study Flow" },
       {
         name: "description",
         content: "See how your workload breaks down across courses, projects, and personal life.",
       },
-      { property: "og:title", content: "Categories — Scholar Tasks" },
+      { property: "og:title", content: "Categories — Study Flow" },
       {
         property: "og:description",
         content: "See how your workload breaks down across courses, projects, and personal life.",

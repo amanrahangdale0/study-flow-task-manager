@@ -7,12 +7,12 @@ import { useTasks } from "@/lib/task-store";
 export const Route = createFileRoute("/completed")({
   head: () => ({
     meta: [
-      { title: "Completed Tasks — Scholar Tasks" },
+      { title: "Completed Tasks — Study Flow" },
       {
         name: "description",
         content: "A record of every assignment and reading you've finished this semester.",
       },
-      { property: "og:title", content: "Completed Tasks — Scholar Tasks" },
+      { property: "og:title", content: "Completed Tasks — Study Flow" },
       {
         property: "og:description",
         content: "A record of every assignment and reading you've finished this semester.",

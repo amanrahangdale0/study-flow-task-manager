@@ -7,12 +7,12 @@ import { useTasks } from "@/lib/task-store";
 export const Route = createFileRoute("/pending")({
   head: () => ({
     meta: [
-      { title: "Pending Tasks — Scholar Tasks" },
+      { title: "Pending Tasks — Study Flow" },
       {
         name: "description",
         content: "Everything still to do or in progress, sorted so nothing slips past a deadline.",
       },
-      { property: "og:title", content: "Pending Tasks — Scholar Tasks" },
+      { property: "og:title", content: "Pending Tasks — Study Flow" },
       {
         property: "og:description",
         content: "Everything still to do or in progress, sorted so nothing slips past a deadline.",

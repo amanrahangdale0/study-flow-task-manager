@@ -19,13 +19,13 @@ import { useTasks } from "@/lib/task-store";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Dashboard — Scholar Tasks for Students" },
+      { title: "Dashboard — Study Flow" },
       {
         name: "description",
         content:
           "A calm dashboard for college students: track assignments, deadlines, and personal tasks with progress and overdue alerts.",
       },
-      { property: "og:title", content: "Dashboard — Scholar Tasks for Students" },
+      { property: "og:title", content: "Dashboard — Study Flow" },
       {
         property: "og:description",
         content:
