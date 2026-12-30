@@ -77,21 +77,20 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Scholar Tasks — Student Task Manager" },
-      {
-        name: "description",
-        content:
-          "A clean task manager for college students: assignments, deadlines, priorities and progress in one dashboard.",
-      },
-      { property: "og:title", content: "Scholar Tasks — Student Task Manager" },
-      {
-        property: "og:description",
-        content: "Assignments, deadlines, priorities and progress in one calm dashboard.",
-      },
+      { title: "Study Flow" },
+      { name: "description", content: "A student task manager for assignments, categories, deadlines and progress, with browser-local storage." },
+      { property: "og:title", content: "Study Flow" },
+      { property: "og:description", content: "A student task manager for assignments, categories, deadlines and progress, with browser-local storage." },
       { property: "og:type", content: "website" },
+      { property: "og:image", content: "https://study-flow-aman.vercel.app/social-preview.png" },
+      { property: "og:image:alt", content: "Study Flow project cover by Aman Rahangdale" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Study Flow" },
+      { name: "twitter:description", content: "A student task manager for assignments, categories, deadlines and progress, with browser-local storage." },
+      { name: "twitter:image", content: "https://study-flow-aman.vercel.app/social-preview.png" },
     ],
     links: [
+      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
@@ -102,7 +101,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
     ],
   }),
   shellComponent: RootShell,
