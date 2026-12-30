@@ -4,7 +4,6 @@ import {
   CheckCircle2,
   Circle,
   FolderKanban,
-  GraduationCap,
   LayoutDashboard,
   ListTodo,
   Menu,
@@ -78,9 +77,7 @@ function NavLinks({ onNavigate }: { onNavigate?: () => void }) {
 function Brand() {
   return (
     <div className="flex items-center gap-2.5">
-      <span className="flex size-9 items-center justify-center rounded-xl bg-primary text-primary-foreground">
-        <GraduationCap className="size-5" />
-      </span>
+      <img src="/brand.png" width={36} height={36} alt="" className="shrink-0 rounded-xl" />
       <span className="text-[0.95rem] font-semibold tracking-tight">Study Flow</span>
     </div>
   );
@@ -139,7 +136,8 @@ export function AppShell({ children }: { children: ReactNode }) {
             >
               <Menu className="size-5" />
             </Button>
-            <div className="lg:hidden">
+            <div className="flex shrink-0 items-center gap-1.5 lg:hidden">
+              <img src="/brand.png" width={24} height={24} alt="" className="rounded-md" />
               <span className="text-sm font-semibold tracking-tight">Study Flow</span>
             </div>
 
